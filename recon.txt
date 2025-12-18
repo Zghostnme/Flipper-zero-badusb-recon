@@ -1,3 +1,4 @@
+rem Made by Zghostnme
 GUI r
 DELAY 500
 STRING powershell
@@ -31,3 +32,4 @@ STRING Get-WmiObject Win32_Share | Out-File -FilePath C:\temp\sysdiagnostic.txt 
 ENTER
 DELAY 1000
 ALT F4
+
