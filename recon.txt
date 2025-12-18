@@ -1,0 +1,33 @@
+GUI r
+DELAY 500
+STRING powershell
+ENTER
+DELAY 1000
+STRING New-Item -Path "C:\temp" -ItemType Directory
+ENTER
+DELAY 1250
+STRING whoami | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 500
+STRING ipconfig | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 1000
+STRING systeminfo | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 3000
+STRING gps | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 2000
+STRING gsv | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 2000
+STRING Get-LocalUser | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 1000
+STRING Get-NetTCPConnection | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 3000
+STRING Get-WmiObject Win32_Share | Out-File -FilePath C:\temp\sysdiagnostic.txt -Append
+ENTER
+DELAY 1000
+ALT F4
